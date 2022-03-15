@@ -1,4 +1,4 @@
-Welcome to the NodeJS_Express_MongoDB_Heroku wiki!
+Welcome to the N1 wiki!
 
 App Running - https://github.com/sujithv298/N1/wiki/App-Running
 
